@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-4aq6.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1d5c47?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://portfolio-4aq6.vercel.app/assets/docs/resume.pdf"><img src="https://img.shields.io/badge/Resume-15191e?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://shahid-hussain.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1d5c47?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://shahid-hussain.vercel.app/assets/docs/resume.pdf"><img src="https://img.shields.io/badge/Resume-15191e?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/shahid-s/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shahussain891@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -23,7 +23,7 @@ I build data-heavy web products end to end, from the pipeline and the database t
 
 A live cricket stats site and game. Look up any player, draft an all-time XI, run an IPL auction with friends, or take a real squad through a season, with every match simulated ball by ball from real records.
 
-<a href="https://whatifxi.com"><img src="https://portfolio-4aq6.vercel.app/assets/images/whatifxi/match.jpg" alt="A simulated IPL match in What If XI" width="100%" /></a>
+<a href="https://whatifxi.com"><img src="images/whatifxi-match.jpg" alt="A simulated IPL match in What If XI" width="100%" /></a>
 
 - **10M+ deliveries** turned into PostgreSQL through a Parquet and DuckDB pipeline that GitHub Actions rebuilds every week
 - **Within 2%** of real first-innings totals on 72 IPL matches the simulator never saw
